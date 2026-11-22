@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="BankPayment\**" />
+    <EmbeddedResource Remove="BankPayment\**" />
+    <None Remove="BankPayment\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.1" />
+    <PackageReference Include="CsvHelper" Version="32.0.3" />
+    <PackageReference Include="Polly" Version="8.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CrossCutting\CDNManager\CDNManager.csproj" />
+    <ProjectReference Include="..\CrossCutting\ElasticSearch\ElasticSearch.csproj" />
+    <ProjectReference Include="..\CrossCutting\JibitPaymentGateway\JibitPaymentGateway.csproj" />
+    <ProjectReference Include="..\CrossCutting\ParsianPaymentGateway\ParsianPaymentGateway.csproj" />
+    <ProjectReference Include="..\CrossCutting\RabbitMQHelper\RabbitMQHelper.csproj" />
+    <ProjectReference Include="..\CrossCutting\RedisCache\RedisCache.csproj" />
+    <ProjectReference Include="..\CrossCutting\SadadPaymentGateway\SadadPaymentGateway.csproj" />
+    <ProjectReference Include="..\CrossCutting\TomanPaymentGateway\TomanPaymentGateway.csproj" />
+    <ProjectReference Include="..\Framework\Infrastructure\Infrastructure.csproj" />
+    <ProjectReference Include="..\CrossCutting\MailKitEmailSender\MailKitEmailSender.csproj" />
+    <ProjectReference Include="..\Repository\Repository.csproj" />
+  </ItemGroup>
+
+</Project>

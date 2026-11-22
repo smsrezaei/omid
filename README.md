@@ -1,0 +1,32 @@
+- Tina Platform is commercial platform of modular monolithic clean architecture project maked by myself 
+- except for simplicity Repository layer is out side of Infrastructure project
+- it have crosscutting folder to work with all third parties in this case rabbit and redis 
+- it uses ef core 
+- on db for microsoft identity to issue token for all web sub system named tina and code first 
+- on db in this case ECommerce to manage and sold products db first 
+- the hurt of system is cartservice in TinaFramework-omid\Service\Cart\CartService.cs for omid bank 
+- to sale product to users 
+- it have self api controller in presentation api folder 
+- after login user can create his factor and reserve his products 
+- and out side of finantial concepts can comfirm his backet 
+-  with out box pattern we publish message for user order event in rabbit 
+- for manage users permission we use redis cache outside of database 
+- our infra  layer has common shared contracts 
+- in shared we have dto and fluent validation 
+- for this little use case we havee miniprofiler for observerability like actuator in java not open telemetry full control 
+- we have application service project 
+- we have domain project same as db entities named entities 
+- we have default api project named presenation 
+- and all crosscutting concerns found on crosscuutting folder 
+- we used ms log console log and nlog file log right now in this project 
+- please restore databases tina , ecommerce 
+- config db rabbit redis 
+- and all we set you can get token with 09121464416 user and 123mnbZAQ! pass
+- and buy products with swagger 
+- also we have unit test and integration test in these project 
+- ddd desiiign in right there db with db schemas 
+- we can find aggregatest and bounded contexts riight there 
+- we have repository and uow classes to implemet cqs or cqrs 
+- but for light weight and productivity we havent mediatr or wolverine library right there 
+- all set 
+- glad to contribute wiith you 
